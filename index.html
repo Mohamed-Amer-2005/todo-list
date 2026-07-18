@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>TO-DO list</title>
+  </head>
+  <body>
+    <div class="container">
+      <div class="head"><h3>Student Management</h3></div>
+      <div class="info">
+        <input
+          type="text"
+          class="uInput"
+          id="name"
+          name="uName"
+          placeholder="Enter Your Name"
+        />
+
+        <input
+          type="number"
+          class="uInput"
+          name="uAge"
+          id="age"
+          placeholder="Enter Your Age"
+        />
+
+        <input
+          type="text"
+          class="uInput"
+          name="uDepartment"
+          id="department"
+          placeholder="Enter Your Department"
+        />
+        <input
+          type="number"
+          class="uInput"
+          name="uGrade"
+          id="grade"
+          placeholder="Enter Your Grade"
+        />
+        <input type="submit" id="btn" value="Add Student" class="btn1" />
+        <button class="saveChanges" onclick="saveChangesButton()">
+          Save changes
+        </button>
+      </div>
+
+      <div class="TableList">
+        <table border="1">
+          <thead>
+            <th>Index</th>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Age</th>
+            <th>Department</th>
+            <th>Grade</th>
+            <th>Actions</th>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+    <script src="index.js"></script>
+  </body>
+</html>
